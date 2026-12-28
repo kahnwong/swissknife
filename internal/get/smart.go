@@ -31,7 +31,7 @@ func nvmeSmart(device string) error {
 		v := reflect.ValueOf(sm)
 		typeOfS := v.Type()
 
-		if v.Kind() == reflect.Ptr {
+		if v.Kind() == reflect.Pointer {
 			v = v.Elem()
 			typeOfS = typeOfS.Elem()
 		}

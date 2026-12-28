@@ -6,7 +6,7 @@ import (
 	"net"
 	"strings"
 
-	"github.com/carlmjohnson/requests"
+	"github.com/gophertools/requests/v2"
 	"github.com/kahnwong/swissknife/configs/color"
 )
 

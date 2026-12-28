@@ -8,10 +8,10 @@ require (
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/anatol/smart.go v0.0.0-20260913233941-486c28b93357
 	github.com/atotto/clipboard v0.1.4
-	github.com/carlmjohnson/requests v0.26.3
 	github.com/distatus/battery v0.11.0
 	github.com/dustin/go-humanize v1.1.0
 	github.com/fatih/color v1.19.0
+	github.com/gophertools/requests/v2 v2.26.0
 	github.com/jaypipes/ghw v0.27.0
 	github.com/jedib0t/go-pretty/v6 v6.10.0
 	github.com/libp2p/go-netroute v0.4.0
