@@ -6,7 +6,7 @@ require (
 	charm.land/bubbles/v2 v2.2.2
 	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
-	github.com/anatol/smart.go v0.0.0-20260913233941-486c28b93357
+	github.com/anatol/smart.go v0.0.0-20261201170436-8da543c15c33
 	github.com/atotto/clipboard v0.1.4
 	github.com/distatus/battery v0.11.0
 	github.com/dustin/go-humanize v1.1.0
